@@ -1,10 +1,10 @@
-部署完成
+# 部署
 GitHub 仓库: https://github.com/fjf123zdy/ghg-power-grids
 GitHub Pages 地址: https://fjf123zdy.github.io/ghg-power-grids/
 Manifest 文件: https://fjf123zdy.github.io/ghg-power-grids/manifest.xml
 
-如何使用该插件
-方法一：通过 Sideload（侧载）安装到 Excel 桌面版
+# 如何使用该插件
+## 方法一：通过 Sideload（侧载）安装到 Excel 桌面版
 下载 manifest 文件
 打开浏览器访问 https://fjf123zdy.github.io/ghg-power-grids/manifest.xml
 右键 → "另存为" → 保存到本地（如 D:\manifest.xml）
@@ -26,7 +26,7 @@ Manifest 文件: https://fjf123zdy.github.io/ghg-power-grids/manifest.xml
 在 Excel 的 "开始" 选项卡中，会出现 "GHG核算" 分组
 点击 "排放核算" 按钮即可打开任务面板
 
-方法二：通过 Excel Online（网页版 Excel）使用
+## 方法二：通过 Excel Online（网页版 Excel）使用
 打开 https://www.office.com 登录你的 Microsoft 账号
 打开任意 Excel 工作簿
 点击 "插入" → "Office 加载项" → "上载我的加载项"
@@ -38,7 +38,7 @@ Manifest 文件: https://fjf123zdy.github.io/ghg-power-grids/manifest.xml
 >
 > 按照上述方法一或方法二安装即可使用。
 
-注意事项：
+## 注意事项：
 该插件需要 Excel 2016 或更高版本，或 Microsoft 365 订阅
 首次加载时浏览器可能会提示安全警告，点击"允许"即可
 插件的所有静态资源都托管在 GitHub Pages 上，无需后端服务器
